@@ -6,7 +6,6 @@ This page offers step by steps instructions on how to build the MediEvil Decompi
 ## Getting Started
 Operating System requirements currently unknown.
 
-`
 apt-get update
 
 # install git and clone the repo
@@ -19,7 +18,7 @@ git submodule update --init --recursive
 
 # install python packages
 pip3 install -r tools/requirements-python.txt
-`
+
 
 ## Step One
 TBA
