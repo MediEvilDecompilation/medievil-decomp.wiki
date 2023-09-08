@@ -64,29 +64,30 @@ Add the following to (or create) the `.vscode/settings.json` file for VSCode to 
 # c_cpp_properties.json
 
 ```jsonc
-{`
-    `"configurations": [`
-        `{`
-            `"name": "Linux",`
-            `"compilerPath": "${default}",`
-            `"compilerArgs": [`
-                `"-m32"`
-            `],`
-            `"intelliSenseMode": "${default}", // Shouldn't matter`
-            `"includePath": [`
-                `"${workspaceFolder}/**",`
-                `"src",`
-                `"build",`
-                `"include"`
-            `],`
-            `"defines": [`
-                `"_LANGUAGE_C"`
-            `],`
-            `"cStandard": "gnu89", // C89 + some GNU extensions from C99 like C++ comments`
-            `"cppStandard": "${default}"`
-        `}`
-    `],`
-    `"version": 4`
-`}
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "compilerPath": "${default}", // Needs to not be "" for -m32 to work
+            "compilerArgs": [
+                "-m32" // Removes integer truncation warnings with gbi macros
+            ],
+            "intelliSenseMode": "${default}", // Shouldn't matter
+            "includePath": [ // Matches makefile's includes
+                "${workspaceFolder}/**",
+                "src",
+                "assets",
+                "build",
+                "include"
+            ],
+            "defines": [
+                "_LANGUAGE_C" // For gbi.h
+            ],
+            "cStandard": "gnu89", // C89 + some GNU extensions from C99 like C++ comments
+            "cppStandard": "${default}" // Only ZAPD uses C++, so doesn't really matter
+        }
+    ],
+    "version": 4
+}
 ```
 
