@@ -1,36 +1,46 @@
 # Build Guide
 
 ## Introduction
+
 This page offers step by steps instructions on how to build the MediEvil Decompilation Project using your MediEvil 1 and 2 US PSX Bin/Cue files. 
 
-## Getting Started
-Operating System requirements currently unknown.
+## Getting started
+
+These instructions are confirmed to work on WSL using Windows.
+
+Exact operating System requirements currently unknown.
+
 ```bash
 apt-get update
+apt-get install -y git curl make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang-format python3-pip p7zip-full
 ```
 
-# install git and clone the repo
+### Clone the repository
+
 ```bash
-apt-get install -y git
 git clone https://github.com/DerpPrincess/medievil-decomp
 cd medievil-decomp
 ```
 
-# update submodules
+### Update submodules
+
 ```bash
 git submodule update --init --recursive
 ```
 
-# install python packages
+### Install python packages
+
 ```bash
 pip3 install -r tools/requirements-python.txt
 ```
 
-## Step One
+## Building steps
+
+### Step One
 TBA
 
-## Step Two
+### Step Two
 TBA
 
-## Step Three
+### Step Three
 TBA
