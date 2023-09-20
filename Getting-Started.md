@@ -64,7 +64,7 @@ Use the following command to disassemble the game binaries:
 make extract
 ```
 
-### Build the project
+### Build
 ```bash
 make all
 ```
