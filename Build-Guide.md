@@ -1,25 +1,53 @@
 # Build Guide
 
-## Introduction
+## Installation
 
-This page offers step by steps instructions on how to build the MediEvil Decompilation Project using your MediEvil 1 and 2 US PSX Bin/Cue files. 
+This page offers step by steps instructions on how to build the MediEvil Decompilation Project using your MediEvil 1 US PSX copy of the game. 
 
 ## Getting started
 
-These instructions are confirmed to work on WSL using Windows.
+### Linux (Native or under WSL / VM)
 
-Exact operating System requirements currently unknown.
+#### 1. Install build dependencies
 
+The build process has the following package requirements:
+
+* git
+* make
+* gcc-mipsel-linux-gnu
+* binutils-mipsel-linux-gnu
+* clang
+* clang-format
+* python3
+* python3-pip
+
+Under Debian / Ubuntu (which we recommend using), you can install them with the following commands:
 ```bash
 sudo apt-get update
-sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang clang-format python3 python3-pip p7zip-full
+sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang clang-format python3 python3-pip
 ```
 
 ### Clone the repository
 
+Create your own fork of the repository at `https://github.com/DerpPrincess/medievil-decomp`. Then clone your fork where you wish to have the project, with the command:
+
 ```bash
-git clone https://github.com/DerpPrincess/medievil-decomp
+git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git
+```
+
+This will copy the GitHub repository contents into a new folder in the current directory called `medievil-decomp`. Change into this directory before doing anything else:
+```bash
 cd medievil-decomp
+```
+
+#### Install python dependencies
+
+The build process has a few python packages required that are located in `/tools/requirements-python.txt`.
+
+To install them simply run in a terminal:
+
+```bash
+python3 -m pip install -r ./tools/requirements-python.txt
 ```
 
 ### Update submodules
@@ -27,13 +55,6 @@ cd medievil-decomp
 ```bash
 git submodule update --init --recursive
 ```
-
-### Install python packages
-
-```bash
-pip3 install -r tools/requirements-python.txt
-```
-
 ## Building steps
 
 ### Step One
