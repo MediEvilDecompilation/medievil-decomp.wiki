@@ -12,7 +12,7 @@ Exact operating System requirements currently unknown.
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y git curl make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang-format python3-pip p7zip-full
+sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang clang-format python3 python3-pip p7zip-full
 ```
 
 ### Clone the repository
