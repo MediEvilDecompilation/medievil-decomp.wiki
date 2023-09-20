@@ -16,13 +16,14 @@ The build process has the following package requirements:
 * binutils-mipsel-linux-gnu
 * clang
 * clang-format
+* clang-tidy-14
 * python3
 * python3-pip
 
 Under Debian / Ubuntu (which we recommend using), you can install them with the following commands:
 ```bash
 sudo apt-get update
-sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang clang-format python3 python3-pip
+sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu clang clang-format clang-tidy-14 python3 python3-pip
 ```
 
 ### Clone the repository
