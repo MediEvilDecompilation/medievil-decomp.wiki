@@ -27,7 +27,7 @@ sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu 
 
 ### Clone the repository
 
-Create your own fork of the repository at `https://github.com/DerpPrincess/medievil-decomp`. Then clone your fork where you wish to have the project, with the command:
+Create your own fork of the repository at `https://github.com/MediEvilDecompilation/medievil-decomp`. Then clone your fork where you wish to have the project, with the command:
 
 ```bash
 git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git
