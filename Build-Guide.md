@@ -1,5 +1,3 @@
-# Build Guide
-
 ## Installation
 
 This page offers step by steps instructions on how to build the MediEvil Decompilation Project using your MediEvil 1 US PSX copy of the game. 
