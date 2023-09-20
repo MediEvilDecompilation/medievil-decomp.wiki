@@ -38,7 +38,7 @@ This will copy the GitHub repository contents into a new folder in the current d
 cd medievil-decomp
 ```
 
-#### Install python dependencies
+### Install python dependencies
 
 The build process has a few python packages required that are located in `/tools/requirements-python.txt`.
 
