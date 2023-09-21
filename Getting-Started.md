@@ -58,6 +58,11 @@ git submodule update --init --recursive
 * Use a software such as [imgburn](https://www.imgburn.com/) to rip your copy of Medievil US for the PSX.
 * Use any software with cue/bin support such as [PowerISO](https://www.poweriso.com/) to extract the game binaries from your disk image, and put the files inside `/disk/`
 
+Note: We only care about binaries containing code for now, so those would be:
+* MEDIEVIL.EXE
+* SCUS_942.27
+* OVERLAYS (whole folder)
+
 ### Initialization
 
 Use this command to `clean`, `extract` the assembly and `build` the project:
