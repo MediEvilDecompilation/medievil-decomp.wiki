@@ -65,7 +65,7 @@ Use this command to `clean`, `extract` the assembly and `build` the project:
 ```bash
 make init
 ```
-Make sure you get an OK on all the files before proceeding to decompile any function.
+Make sure you get an **OK** on all the files before proceeding to decompile any function.
 
 ## Individual commands
 
