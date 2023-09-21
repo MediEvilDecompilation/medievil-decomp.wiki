@@ -96,5 +96,5 @@ make check
 # Build and check
 Use the following command to build and check the project in one go:
 ```bash
-make all
+make
 ```
