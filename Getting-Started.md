@@ -59,7 +59,7 @@ Use any software with cue/bin support such as PowerISO to extract the game binar
 
 ## Building steps
 
-## Initialization
+# Initialization
 
 Use this command to `clean`, `extract` the assembly and `build` the project:
 ```bash
