@@ -59,6 +59,22 @@ Use any software with cue/bin support such as PowerISO to extract the game binar
 
 ## Building steps
 
+## Initialization
+
+Use this command to `clean`, `extract` the assembly and `build` the project:
+```bash
+make init
+```
+Make sure you get an OK on all the files before proceeding to decompile any function.
+
+## Individual commands
+
+### Cleaning
+Use the following command to clean any untracked files by git:
+```bash
+make clean
+```
+
 ### Assembly extraction
 Use the following command to disassemble the game binaries:
 ```bash
@@ -66,6 +82,19 @@ make extract
 ```
 
 ### Build
+Use the following command to build the project:
+```bash
+make build
+```
+
+### Check
+Use the following command to confirm the built binaries are matching the binaries from the original game:
+```bash
+make check
+```
+
+# Build and check
+Use the following command to build and check the project in one go:
 ```bash
 make all
 ```
