@@ -55,9 +55,7 @@ python3 -m pip install -r ./tools/requirements-python.txt
 git submodule update --init --recursive
 ```
 ### Disk extraction
-Use any software with cue/bin support such as PowerISO to extract the game binaries from your own copy of Medievil US PSX, and put the files inside /disk/medievil/
-
-## Building steps
+Use any software with cue/bin support such as PowerISO to extract the game binaries from your own copy of Medievil US PSX, and put the files inside `/disk/`
 
 ### Initialization
 
