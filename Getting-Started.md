@@ -61,7 +61,7 @@ git submodule update --init --recursive
 Note: We only care about binaries containing code for now, so those would be:
 * MEDIEVIL.EXE
 * SCUS_942.27
-* OVERLAYS (whole folder)
+* OVERLAYS (and it's contents)
 
 ### Initialization
 
