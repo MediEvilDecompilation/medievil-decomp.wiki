@@ -9,7 +9,6 @@ This page offers step by steps instructions on how to build the MediEvil Decompi
 #### 1. Install build dependencies
 
 The build process has the following package requirements:
-
 * git
 * make
 * gcc-mipsel-linux-gnu
@@ -28,7 +27,7 @@ sudo apt-get install -y git make gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu 
 
 ### Clone the repository
 
-Create your own fork of the repository at `https://github.com/MediEvilDecompilation/medievil-decomp`. Then clone your fork where you wish to have the project, with the command:
+Create your own fork of the repository at `https://github.com/MediEvilDecompilation/medievil-decomp`, then clone your fork where you wish to have the project with the command:
 
 ```bash
 git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git
@@ -55,17 +54,17 @@ python3 -m pip install -r ./tools/requirements-python.txt
 git submodule update --init --recursive
 ```
 ### Disk extraction
-* Use a software such as [imgburn](https://www.imgburn.com/) to rip your copy of Medievil US for the PSX.
-* Use any software with cue/bin support such as [PowerISO](https://www.poweriso.com/) to extract the game binaries from your disk image, and put the files inside `/disk/`
+* Use software, such as [imgburn](https://www.imgburn.com/), to rip your copy of MediEvil US for the PSX.
+* Use any software with cue/bin support, such as [PowerISO](https://www.poweriso.com/), to extract the game binaries from your disk image and then put the files inside `/disk/`.
 
-Note: We only care about binaries containing code for now, so those would be:
+Note: We only care about binaries containing code, for now, so those would be:
 * MEDIEVIL.EXE
 * SCUS_942.27
 * OVERLAYS (and it's contents)
 
 ### Initialization
 
-Use this command to `clean`, `extract` the assembly and `build` the project:
+Use this command to `clean`, `extract` the assembly, and `build` the project:
 ```bash
 make init
 ```
