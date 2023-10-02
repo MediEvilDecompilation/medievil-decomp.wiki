@@ -1,1 +1,2 @@
-added page to generate link, writing soon :tm:
+## What is a Git Rebase Workflow
+A Git rebase workflow is a strategy for managing changes in a Git repository that involves incorporating changes from one branch into another by reapplying the commits from the source branch onto the target branch. This creates a linear history and helps keep the commit history cleaner. It's commonly used for feature branches to keep the main branch up to date with the latest changes. Instead of creating branches on the main tree, you will fork a copy using the fork button, found on the top right of this page: https://github.com/MediEvilDecompilation/medievil-decomp, asdf
