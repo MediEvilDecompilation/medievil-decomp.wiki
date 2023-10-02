@@ -1,0 +1,1 @@
+added page to generate link, writing soon :tm:
