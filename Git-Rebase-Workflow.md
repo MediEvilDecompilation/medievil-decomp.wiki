@@ -11,39 +11,39 @@ Fork the Repository:
 
 
 Clone Your Fork:
-        On your GitHub profile, open the forked repository.
-        Click the "Code" button and copy the URL of your forked repository.
-        Open your terminal and use the following git command: `git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git`
+- On your GitHub profile, open the forked repository.
+- Click the "Code" button and copy the URL of your forked repository.
+- Open your terminal and use the following git command: `git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git`
 
-    Create a New Branch:
-        You'll by default be checkout `main`
-        Use `git checkout -b new-feature` to create and switch to a new branch (replace "new-feature" with your branch name).
+Create a New Branch:
+- You'll by default be checkout `main`
+- Use `git checkout -b new-feature` to create and switch to a new branch (replace "new-feature" with your branch name).
 
-    Make Changes:
-        Make the desired changes to your code in the new branch.
+Make Changes:
+- Make the desired changes to your code in the new branch.
 
-    Commit Changes:
-        Use `git add .` to stage all your changes or you could use a git UI such as the one built into Visual Studio Code for specific files.
-        Use `git commit -m "Description of your changes"` to commit your changes to the branch.
+Commit Changes:
+- Use `git add .` to stage all your changes or you could use a git UI such as the one built into Visual Studio Code for specific files.
+- Use `git commit -m "Description of your changes"` to commit your changes to the branch.
 
-    Push Changes to Your Fork:
-        Use `git push` to push your changes to your fork on GitHub.
+Push Changes to Your Fork:
+- Use `git push` to push your changes to your fork on GitHub.
 
-    Create a Pull Request (PR):
-        Go to your fork's GitHub page.
-        Click the "Pull Requests" tab and then "New Pull Request."
-        Choose the base branch, which is typically MediEvilDecompilation/medievil-decomp's main branch.
-        Choose your fork's branch as the compare branch.
-        Add a title and description for your PR and then click "Create Pull Request."
+Create a Pull Request (PR):
+- Go to your fork's GitHub page.
+- Click the "Pull Requests" tab and then "New Pull Request."
+- Choose the base branch, which is typically MediEvilDecompilation/medievil-decomp's main branch.
+- Choose your fork's branch as the compare branch.
+- Add a title and description for your PR and then click "Create Pull Request."
 
-    Rebase Your Changes (Git Rebase Workflow):
-        If your PR falls behind the main repository due to other changes, you can update your fork with the latest changes from the main repository:
-            Add the main repository as a remote using `git remote add upstream https://github.com/MediEvilDecompilation/medievil-decomp.git`.
-            Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`.
-            Switch to your branch with `git checkout new-feature`.
-            Use `git rebase upstream/main` to rebase your changes onto the latest main branch.
-            Push the rebased changes with `git push --force-with-lease`.
+Rebase Your Changes (Git Rebase Workflow):
+- If your PR falls behind the main repository due to other changes, you can update your fork with the latest changes from the main repository:
+- Add the main repository as a remote using `git remote add upstream https://github.com/MediEvilDecompilation/medievil-decomp.git`.
+- Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`.
+- Switch to your branch with `git checkout new-feature`.
+- Use `git rebase upstream/main` to rebase your changes onto the latest main branch.
+- Push the rebased changes with `git push --force-with-lease`.
 
-    Review and Merge:
-        Your PR will be reviewed by project maintainers.
-        If approved, it can be merged into the main repository.
+Review and Merge:
+- Your PR will be reviewed by project maintainers.
+- If approved, it can be merged into the main repository.
