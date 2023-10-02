@@ -4,13 +4,13 @@ A Git rebase workflow is a strategy for managing changes in a Git repository tha
 ## How do I do this?
 It's highly recommended to use the terminal for most git actions. GitHub desktop isn't recommended due to being much slower on various actions required repeatedly by this process.
 
-    Fork the Repository:
-        Go to https://github.com/MediEvilDecompilation/medievil-decomp.
-        Click the "Fork" button on the top right. This creates your own copy of the repository under your GitHub account.
-        Note that by default you'll only fork main, so you may want to uncheck the box to fork all branches.
+Fork the Repository:
+- Go to https://github.com/MediEvilDecompilation/medievil-decomp.
+- Click the "Fork" button on the top right. This creates your own copy of the repository under your GitHub account.
+- Note that by default you'll only fork main, so you may want to uncheck the box to fork all branches.
 
 
-    Clone Your Fork:
+Clone Your Fork:
         On your GitHub profile, open the forked repository.
         Click the "Code" button and copy the URL of your forked repository.
         Open your terminal and use the following git command: `git clone https://github.com/<YOUR_USERNAME>/medievil-decomp.git`
