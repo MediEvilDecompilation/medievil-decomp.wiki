@@ -1,6 +1,6 @@
 This page is a stub. WIP.
 
-Although is is the goal of the administrators to disassemble all of the game's binaries long before having everyone rushing to match functions, perhaps the information contained here is useful to those of you who are curious how we went about this process. This information can be used for many of your favorite games.
+Although is is the goal of the administrators to disassemble all of the game's binaries long before having everyone rush to match functions, perhaps the information contained here is useful to those of you who are curious how we went about this process. This information can be used for many of your favorite games.
 
 This page is a stub. WIP.
 
