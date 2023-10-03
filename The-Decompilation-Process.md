@@ -1,3 +1,5 @@
+Please note, as of October 2nd, 2023, this page is a WIP. This is a basic scaffold of what will be on here.
+
 ## Working With Others
 tba
 
@@ -17,7 +19,7 @@ tba
 tba
 
 ## Matching a Function
-tba
+tba - Add section for "Decompiling your first function" and also include an example of a more complex function.
 
 ## Using Decomp.me
 tba
