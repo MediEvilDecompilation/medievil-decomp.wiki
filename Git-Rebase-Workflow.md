@@ -38,7 +38,7 @@ Create a Pull Request (PR):
 Rebase Your Changes (Git Rebase Workflow):
 - If your PR falls behind the main repository due to other changes, you can update your fork with the latest changes from the main repository:
 - Add the main repository as a remote using `git remote add upstream https://github.com/MediEvilDecompilation/medievil-decomp.git`.
-- Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`. Also, it's highly recommended from this point forward once setting the upstream to always start your day by fetching and rebasing to avoid lots of conflicts.
+- Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`.
 - Switch to your branch with `git checkout new-feature`.
 - Use `git rebase upstream/main` to rebase your changes onto the latest main branch.
 - Push the rebased changes with `git push --force-with-lease`.
@@ -46,3 +46,13 @@ Rebase Your Changes (Git Rebase Workflow):
 Review and Merge:
 - Your PR will be reviewed by project maintainers.
 - If approved, it can be merged into the main repository.
+
+## Fetch Often, Rebase Often
+It's highly recommended from this point forward that once setting the upstream remote (and by default having your origin remote) to always start your day by fetching all and rebasing your origin main against upstream/main to avoid lots of conflicts.
+
+## Dealing with Merge Conflicts
+If when trying to rebase you encounter lots of conflicts, you will either need to address them all a step at a time (see below) or can abort the rebase process by typing `git rebase --abort`. If you abort, you could try merging upstream/main into your current branch to see if it updates refs successfully. To deal with the conflicts, however...
+
+Look carefully at the various conflicts in your files, see which one you should accept as "true". Perhaps it's bringing in garbage that's now incorrect due to a few changes that you fixed 5 commits ago? You could try copy/pasting the "correct" info each time, or going through the process each step of the rebase process. To continue using the command line, it's `git rebase --continue`, though we recommend using the Git UI built into Visual Studio Code for this issue.
+
+If you need help with this process, feel free to ask on the Discord server! It can be a little confusing at first but it's a great workflow!
