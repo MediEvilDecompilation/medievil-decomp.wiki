@@ -9,7 +9,6 @@ Fork the Repository:
 - Click the "Fork" button on the top right. This creates your own copy of the repository under your GitHub account.
 - Note that by default you'll only fork main, so you may want to uncheck the box to fork all branches.
 
-
 Clone Your Fork:
 - On your GitHub profile, open the forked repository.
 - Click the "Code" button and copy the URL of your forked repository.
@@ -39,7 +38,7 @@ Create a Pull Request (PR):
 Rebase Your Changes (Git Rebase Workflow):
 - If your PR falls behind the main repository due to other changes, you can update your fork with the latest changes from the main repository:
 - Add the main repository as a remote using `git remote add upstream https://github.com/MediEvilDecompilation/medievil-decomp.git`.
-- Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`.
+- Fetch the latest changes from the main repository with git fetch upstream. For ease, we recommend `git fetch --all`. Also, it's highly recommended from this point forward once setting the upstream to always start your day by fetching and rebasing to avoid lots of conflicts.
 - Switch to your branch with `git checkout new-feature`.
 - Use `git rebase upstream/main` to rebase your changes onto the latest main branch.
 - Push the rebased changes with `git push --force-with-lease`.
