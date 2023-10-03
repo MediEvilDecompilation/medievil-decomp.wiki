@@ -4,5 +4,5 @@ Although is is the goal of the administrators to disassemble all of the game's b
 
 This page is a stub. WIP.
 
-## disasm_unknown: True
+## disasm_unknown: true
 You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly.
