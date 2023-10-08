@@ -5,7 +5,7 @@ Although is is the goal of the administrators to disassemble all of the game's b
 This page is a stub. WIP.
 
 ## Start by Adding the Binary to the Makefile
-The first thing done is adding the binary extraction to the Makefile. Let's take the overlay Pumpkin Gorge as an example. Pumpkin Gorge is obviously shortened to PG/pg.
+The first thing done is adding the binary to the Makefile. Let's take the overlay Pumpkin Gorge as an example. Pumpkin Gorge is obviously shortened to PG/pg.
 
 **Note**: For this section, you'll want to ignore the *'s in the actual Makefile as this is added here only in the wiki for emphasis!
 
