@@ -99,6 +99,16 @@ segments:
   - [0xD214]
 ```
 
+### The Different Properties
+name: The binary (SV.BIN).
+sha1: The sha1sum, to find this type `sva1sum ./disk/OVERLAYS/SV.BIN` in the root directory in a terminal.
+options: Added options for Splat.
+platform: The console/platform the game is based on, in MediEvil's case it is on the PlayStation 1, so psx.
+basename: ovlsv, meaning overlay Sleeping Village.
+base_path: .. - meaning the root or where to start the traversal for other options.
+
+
+
 
 ### disasm_unknown: true
 You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly.
