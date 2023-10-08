@@ -17,7 +17,7 @@ OVL_PG			:= pg
 
 In the case of an overlay, you can find the overlays instruction and add it as part of the necessary overlays (this is obviously not necessary in cases of things which are not overlays).
 
-```
+```makefile
 overlays: ac ag cc ch cr credits dc ee eh gg gs gy1 gy2 hh hr ia la landmap pd **pg** ps sf sv td tl zl
 ```
 
