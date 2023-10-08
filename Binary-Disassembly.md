@@ -7,7 +7,10 @@ This page is a stub. WIP.
 ## Start by Adding the Binary to the Makefile
 The first thing done is adding the binary extraction to the Makefile. Let's take the overlay Pumpkin Gorge as an example. Pumpkin Gorge is obviously shortened to PG/pg.
 
+**Note**: For this section, you'll want to ignore the *'s in the actual Makefile, this is added for emphasis!
+
 The following can be added at the top in the appropriate place.
+
 ```
 OVL_PG			:= pg
 ```
