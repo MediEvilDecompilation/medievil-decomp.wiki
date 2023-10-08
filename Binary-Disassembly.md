@@ -50,7 +50,7 @@ If you're working with a project which already contains a splat yaml files, then
 ### Using Splat To Generate One For You
 You can also using Splat directly to do that. Instructions on how to do that will be added here soon!
 
-## Creating a symbols file
+## Creating a Symbols File
 Also inside your config folder/directory, you'll find some txt files which start with the word symbols. STUB WIP.
 
 ## disasm_unknown: true
