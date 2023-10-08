@@ -11,7 +11,7 @@ The first thing done is adding the binary to the Makefile. Let's take the overla
 
 The following can be added at the top in the appropriate place.
 
-```makefile
+```make
 OVL_PG			:= pg
 ```
 
