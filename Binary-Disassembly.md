@@ -110,8 +110,13 @@ segments:
 ### disasm_unknown: true
 You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly.
 
+## Finding The Size Of the Binary
+The process of finding the size of the binary is quite simple. You will need to use a hex editor program, such as HxD, to open the binary then scroll all the way to the bottom and find the very last address. Using Pumpkin Gorge again as an example, 0x94DF is the final value, so the size is 0x94E0 because you need to add 1 bit to it. Make sure to read the next section to understand why.
+
 ### Size Must Be 0 Aligned
-Under the segment property, the size of the overlay (which is indicated by the line - [0x0000] must end in a multiple of 4 (0, 4, 8, or C in hexadecimal). So, when using a hex editor, if the size you see is, for example, 0x94DF, the nearest 0 Aligned value is 0x94E0 which is the correct size.
+Under the segment property, the size of the overlay (which is indicated by the line - [0x0000] must end in a multiple of 4 (0, 4, 8, or C in hexadecimal). , the nearest 0 Aligned value is 0x94E0 which is the correct size.
 
 ## medievil.check.sha
-Inside of the config directory, there is a file called `medievil.check.sha` which contains the sha1sum value of the different binaries. This is the same value you generated for the splat config sha1 property. To reiterate, to generate a sha1sum you will need to type `sva1sum <path to file>`.
+Inside of the config directory, there is a file called `medievil.check.sha` which contains the sha1sum value of the different binaries. This is the same value you generated for the splat config sha1 property. To reiterate, to generate a sha1sum you will need to type `sva1sum <path to file>`, then add it to the file. The MediEvil Decompilation project handles this by order of importance being Main > Game > Overlays, then in alphabetical order, although this isn't necessary.
+
+## 
