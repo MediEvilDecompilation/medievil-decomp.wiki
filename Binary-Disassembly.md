@@ -106,9 +106,6 @@ segments:
 * basename: ovlsv, meaning overlay Sleeping Village.
 * base_path: .. - meaning the root or where to start the traversal for other options.
 
-### disasm_unknown: true
-You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly.
-
 ## Finding The Size Of the Binary
 The process of finding the size of the binary is quite simple. You will need to use a hex editor program, such as HxD, to open the binary then scroll all the way to the bottom and find the very last address. Using Pumpkin Gorge again as an example, 0x94DF is the final value, so the size is 0x94E0 because you need to add 1 bit to it. Make sure to read the next section to understand why.
 
@@ -116,4 +113,16 @@ The process of finding the size of the binary is quite simple. You will need to 
 Under the segment property, the size of the overlay (which is indicated by the line - [0x0000] must end in a multiple of 4 (0, 4, 8, or C in hexadecimal). , the nearest 0 Aligned value is 0x94E0 which is the correct size.
 
 ## Finding The Different Subsegments
-0x0 is the start of the file as rodata
+Note that in MediEvil, 0x0 is always the start of rodata, however, this isn't always true for every console/game (possibly being dependent on the compiler). Using Pumpkin Gorge again, at some point, you find actual code, and then data.
+
+### disasm_unknown: true
+You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly. So, under subsegments, if you change `- [0x0, rodata]` to `- [0x0, asm]` while having this property set to true will force the extracted assembly to show pure assembly (under the asm directory) so that you can tell what is rodata, actual functions, and data.
+
+### Rodata
+alksjdf
+
+### ASM / C
+oaijsdfaoijsdf
+
+### Data
+opaijsdfgaopisjdf
