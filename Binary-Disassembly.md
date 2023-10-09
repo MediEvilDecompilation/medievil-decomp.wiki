@@ -1,8 +1,5 @@
-This page is a stub. WIP.
-
+# Binary Diassembly
 Although it is the goal of the administrators to disassemble all of the game's binaries long before having everyone rush to match functions, perhaps the information contained here is useful to those of you who are curious how we went about this process. This information can be used for many of your favorite games.
-
-This page is a stub. WIP.
 
 ## Adding the Binary to the Makefile
 The first thing done is adding the binary to the Makefile. Let's take the overlay Pumpkin Gorge as an example. Pumpkin Gorge is obviously shortened to PG/pg.
