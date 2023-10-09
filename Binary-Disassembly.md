@@ -1,4 +1,3 @@
-# Binary Diassembly
 Although it is the goal of the administrators to disassemble all of the game's binaries long before having everyone rush to match functions, perhaps the information contained here is useful to those of you who are curious how we went about this process. This information can be used for many of your favorite games.
 
 ## Adding the Binary to the Makefile
@@ -48,7 +47,10 @@ If you're working with a project which already contains a splat yaml files, then
 You can also using Splat directly to do that. Instructions on how to do that will be added here soon!
 
 ## Creating a Symbols File
-Also inside your config folder/directory, you'll find some txt files which start with the word symbols. STUB WIP.
+Also inside your config folder/directory, you'll find some txt files which start with the word symbols. You'll need to add one for the binary you're trying to disassemble. For example, let's say we're doing Zarok's lair, the file would be called `symbols.ovlzl.txt`.
+
+## medievil.check.sha
+Inside of the config directory, there is a file called `medievil.check.sha` which contains the sha1sum value of the different binaries. This is the same value that you will generate for the splat config sha1 property, which is described in the next section. To generate a sha1sum you will need to type `sva1sum <path to file>`, then add it to the file. The MediEvil Decompilation project handles this by order of importance being Main > Game > Overlays, then in alphabetical order, although this isn't necessary.
 
 ## Modifying the Splat Config File
 The Splat Config file is the gateway of the extraction process from the binary to MIPS assembly and C code (as well as rodata and data). Let's take a look at Sleeping Village (SV/sv).
@@ -113,7 +115,5 @@ The process of finding the size of the binary is quite simple. You will need to 
 ### Size Must Be 0 Aligned
 Under the segment property, the size of the overlay (which is indicated by the line - [0x0000] must end in a multiple of 4 (0, 4, 8, or C in hexadecimal). , the nearest 0 Aligned value is 0x94E0 which is the correct size.
 
-## medievil.check.sha
-Inside of the config directory, there is a file called `medievil.check.sha` which contains the sha1sum value of the different binaries. This is the same value you generated for the splat config sha1 property. To reiterate, to generate a sha1sum you will need to type `sva1sum <path to file>`, then add it to the file. The MediEvil Decompilation project handles this by order of importance being Main > Game > Overlays, then in alphabetical order, although this isn't necessary.
-
-## 
+## Finding The Different Subsegments
+0x0 is the start of the file as rodata
