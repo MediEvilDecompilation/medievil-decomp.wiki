@@ -107,8 +107,8 @@ segments:
 * basename: ovlsv, meaning overlay Sleeping Village.
 * base_path: .. - meaning the root or where to start the traversal for other options.
 
-
-
-
 ### disasm_unknown: true
 You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly.
+
+### Size Must Be 0 Aligned
+Under the segment property, the size of the overlay (which is indicated by the line - [0x0000] must end in a multiple of 4 (0, 4, 8, or C in hexadecimal). So, when using a hex editor, if the size you see is, for example, 0x94DF, the nearest 0 Aligned value is 0x94E0 which is the correct size.
