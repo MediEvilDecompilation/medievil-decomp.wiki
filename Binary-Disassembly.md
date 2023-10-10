@@ -118,11 +118,35 @@ Note that in MediEvil, 0x0 is always the start of rodata, however, this isn't al
 ### disasm_unknown: true
 You can add `disasm_unknown: true` as an option to the YAML configuration file to force all data to be extracted as assembly. So, under subsegments, if you change `- [0x0, rodata]` to `- [0x0, asm]` while having this property set to true will force the extracted assembly to show pure assembly (under the asm directory) so that you can tell what is rodata, actual functions, and data.
 
+## Data Segments
+This Wikipedia article may be of help: https://en.wikipedia.org/wiki/Data_segment
+
 ### Rodata
-alksjdf
+Rodata is a segment of memory which contains static constants, read-only data to put it simple.
+
+#### jr / 0800E003
+The MIPS instruction `jr` is typically the end of a function, as denoted by 0800E003. You can search for the first instance of 0800E003 to find the end of the first function. Of course, you need to find the start of the function! To do that, you'll need to find the spot where rodata ends and where the functions start.
 
 ### ASM / C
-oaijsdfaoijsdf
+Assembly is the low level language used by the PlayStation, C code is a higher level language which is what the original developers wrote the code in.
+
+#### Where Do I Find The Bridge Point?
+You'll need to scroll up in the assembly file you generated until you find a section of memory which is the start of the first function for the binary. Can you find where that is? In Pumpkin Gorge's case, it is C8. How do we know? C8 is an addiu instruction. Before it, at C4, is a nop. Above it is a long strand of lb. If you scroll up more, you might start seeing `# INVALID`, and `# handwritten instruction`. Once you have this value, you should add it to the config file. It should currently look like this:
+
+```yaml
+segments:
+  - name: ovlpg
+    type: code
+    start: 0x00000000
+    vram: 0x80010000
+    subsegments:
+      - [0x0, rodata]
+      - [0xC8, asm]
+  - [0x94E0]
+```
 
 ### Data
-opaijsdfgaopisjdf
+This is the segment of data which is for the other types of BSS Data.
+
+#### Finding The Next Bridge Point?
+Now, you should save it and run `make init` again. The easiest way to find this is by scrolling down until you find
