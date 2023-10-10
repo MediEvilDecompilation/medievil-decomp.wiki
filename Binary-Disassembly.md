@@ -149,4 +149,19 @@ segments:
 This is the segment of data which is for the other types of BSS Data.
 
 #### Finding The Next Bridge Point?
-Now, you should save it and run `make init` again. The easiest way to find this is by scrolling down until you find
+Now, you should save it and run `make init` again. You'll have a new assembly file, C8.s. Inside of C8.s, scroll down until you find the first function with `# INVALID` in it, the start address is where data starts. In Pumpkin Gorge's case, this is 0x7310. Note that `# Handwritten Function` does not necessary mean it is wrong, this could just be Splat not recognizing correct MIPS opcodes. Opcodes being things like jal, nop, bne, etc. Your splat config should now look like this:
+
+```yaml
+segments:
+  - name: ovlpg
+    type: code
+    start: 0x00000000
+    vram: 0x80010000
+    subsegments:
+      - [0x0, rodata]
+      - [0xC8, asm]
+      - [0x7310, data]
+  - [0x94E0]
+```
+
+If you do a `make init` and you get an OK, change the asm to c and remove the `disasm_unknown: true` property. Do another `make init` and make sure that you generated the correct files in the src directory. If everything is great, then good job you successfully extracted a binary!
