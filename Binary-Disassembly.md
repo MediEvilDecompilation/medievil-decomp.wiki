@@ -165,3 +165,18 @@ segments:
 ```
 
 If you do a `make init` and you get an OK, change the asm to c and remove the `disasm_unknown: true` property. Do another `make init` and make sure that you generated the correct files in the src directory. If everything is great, then good job you successfully extracted a binary!
+
+Your final segments property should look like this:
+
+```yaml
+segments:
+  - name: ovlpg
+    type: code
+    start: 0x00000000
+    vram: 0x80010000
+    subsegments:
+      - [0x0, rodata]
+      - [0xC8, c]
+      - [0x7310, data]
+  - [0x94E0]
+```
