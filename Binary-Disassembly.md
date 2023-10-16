@@ -99,6 +99,7 @@ segments:
 ```
 
 ### The Different Properties
+Note: This section is still a WIP, sorry!
 * name: The binary (SV.BIN).
 * sha1: The sha1sum, to find this type `sva1sum ./disk/OVERLAYS/SV.BIN` in the root directory in a terminal.
 * options: Added options for Splat.
