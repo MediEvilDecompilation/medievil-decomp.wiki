@@ -152,9 +152,9 @@ segments:
 This is the segment of data which is for the other types of BSS Data.
 
 #### Finding the Next Bridge Point?
-Now, you should save it and run `make init` again. You'll have a new assembly file, C8.s. Inside of C8.s, scroll down until you find the first function with `# INVALID` in it, the start address is where data starts. In Pumpkin Gorge's case, this is 0x7310. Note that `# Handwritten Function` does not necessary mean it is wrong, this could just be Splat not recognizing correct MIPS opcodes. Opcodes being things like jal, nop, bne, etc. 
+Now, you should save it and run `make init` again. You'll have a new assembly file, C8.s. Inside of C8.s, scroll down until you find the first function with `# INVALID` in it, the start address is where data starts. In Pumpkin Gorge's case, this is 0x7310 (Just to be super-duper extra clear: func_80017310 where we care about the last 4 characters... 7310, so 0x7310).
 
-Note, again, that it could be written as `/* handwritten instruction */` depending on the version of splat. 
+Note that `# Handwritten Function` does not necessary mean it is wrong, this could just be Splat not recognizing correct MIPS opcodes. Opcodes being things like jal, nop, bne, etc. 
 
 Your splat config should now look like this:
 
