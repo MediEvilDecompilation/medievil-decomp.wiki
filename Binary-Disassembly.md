@@ -130,7 +130,11 @@ The MIPS instruction `jr` is typically the end of a function, as denoted by 0800
 Assembly is the low level language used by the PlayStation, C code is a higher level language which is what the original developers wrote the code in.
 
 #### Where Do I Find The Bridge Point?
-You'll need to scroll up in the assembly file you generated until you find a section of memory which is the start of the first function for the binary. Can you find where that is? In Pumpkin Gorge's case, it is C8. How do we know? C8 is an addiu instruction. Before it, at C4, is a nop. Above it is a long strand of lb. If you scroll up more, you might start seeing `# INVALID`, and `# handwritten instruction`. Note that it could be written as `/* handwritten instruction */` depending on the version of splat. Try searching for variations until you find what you need! Once you have this value, you should add it to the config file. It should currently look like this:
+You'll need to scroll up in the assembly file you generated until you find a section of memory which is the start of the first function for the binary. Can you find where that is? In Pumpkin Gorge's case, it is C8. How do we know? C8 is an addiu instruction. Before it, at C4, is a nop. Above it is a long strand of lb. If you scroll up more, you might start seeing `# INVALID`, and `# handwritten instruction`. 
+
+Note that it could be written as `/* handwritten instruction */` depending on the version of splat. 
+
+Try searching for that first instance of the addiu instruction! Once you have this value, you should add it to the config file. It should currently look like this:
 
 ```yaml
 segments:
@@ -148,7 +152,11 @@ segments:
 This is the segment of data which is for the other types of BSS Data.
 
 #### Finding the Next Bridge Point?
-Now, you should save it and run `make init` again. You'll have a new assembly file, C8.s. Inside of C8.s, scroll down until you find the first function with `# INVALID` in it, the start address is where data starts. In Pumpkin Gorge's case, this is 0x7310. Note that `# Handwritten Function` does not necessary mean it is wrong, this could just be Splat not recognizing correct MIPS opcodes. Opcodes being things like jal, nop, bne, etc. Your splat config should now look like this:
+Now, you should save it and run `make init` again. You'll have a new assembly file, C8.s. Inside of C8.s, scroll down until you find the first function with `# INVALID` in it, the start address is where data starts. In Pumpkin Gorge's case, this is 0x7310. Note that `# Handwritten Function` does not necessary mean it is wrong, this could just be Splat not recognizing correct MIPS opcodes. Opcodes being things like jal, nop, bne, etc. 
+
+Note, again, that it could be written as `/* handwritten instruction */` depending on the version of splat. 
+
+Your splat config should now look like this:
 
 ```yaml
 segments:
